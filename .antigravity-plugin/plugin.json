@@ -11,5 +11,5 @@
   "homepage": "https://github.com/sieener/skill",
   "repository": "https://github.com/sieener/skill",
   "license": "MIT",
-  "skills": ["./skills/engineering", "./skills/productivity", "./skills/misc/migrate-to-shoehorn", "./skills/misc/setup-pre-commit"]
+  "skills": ["./skills/engineering", "./skills/productivity", "./skills/misc/matt-migrate-to-shoehorn", "./skills/misc/matt-setup-pre-commit"]
 }

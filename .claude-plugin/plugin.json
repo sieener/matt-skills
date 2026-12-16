@@ -19,12 +19,12 @@
     "productivity"
   ],
   "skills": [
-    "./skills/engineering/ask-matt",
-    "./skills/engineering/diagnosing-bugs",
-    "./skills/engineering/grill-with-docs",
-    "./skills/engineering/triage",
-    "./skills/engineering/improve-codebase-architecture",
-    "./skills/engineering/setup-agent-skills",
+    "./skills/engineering/matt-ask-matt",
+    "./skills/engineering/matt-diagnosing-bugs",
+    "./skills/engineering/matt-grill-with-docs",
+    "./skills/engineering/matt-triage",
+    "./skills/engineering/matt-improve-codebase-architecture",
+    "./skills/engineering/matt-setup-agent-skills",
     "./skills/engineering/tdd",
     "./skills/engineering/to-spec",
     "./skills/engineering/to-tickets",
@@ -39,14 +39,14 @@
     "./skills/engineering/pr",
     "./skills/engineering/retro",
     "./skills/engineering/wizard",
-    "./skills/productivity/grill-me",
-    "./skills/productivity/grilling",
-    "./skills/productivity/handoff",
-    "./skills/productivity/teach",
-    "./skills/productivity/to-questionnaire",
-    "./skills/productivity/wait-what",
-    "./skills/productivity/writing-for-agents",
-    "./skills/misc/migrate-to-shoehorn",
-    "./skills/misc/setup-pre-commit"
+    "./skills/productivity/matt-grill-me",
+    "./skills/productivity/matt-grilling",
+    "./skills/productivity/matt-handoff",
+    "./skills/productivity/matt-teach",
+    "./skills/productivity/matt-to-questionnaire",
+    "./skills/productivity/matt-wait-what",
+    "./skills/productivity/matt-writing-for-agents",
+    "./skills/misc/matt-migrate-to-shoehorn",
+    "./skills/misc/matt-setup-pre-commit"
   ]
 }
