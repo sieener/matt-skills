@@ -1,6 +1,6 @@
 ---
-name: implement-spec
-description: "Implement the result of the to-spec and to-tickets skills in code."
+name: matt-implement-spec
+description: "Implement the result of the matt-to-spec and matt-to-tickets skills in code."
 disable-model-invocation: true
 ---
 
@@ -28,21 +28,21 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 4. Use a fresh **implementer subagent** for each ticket, each in its own worktree on its own branch. Each implementer subagent:
    - confirms its worktree is based on the integration branch before starting, and resets onto it if not;
-   - loads the `tdd` skill (the Skill tool, where the CLI has one) to build the ticket;
+   - loads the `matt-tdd` skill (the Skill tool, where the CLI has one) to build the ticket;
    - merges the integration branch tip into its own branch before reporting done
 
 5. Once an **implementer subagent** completes, merge its work to the integration branch with a **merger subagent**. After the first merge, if the issue tracker closes work through PRs, or the user asks for one, open a draft PR marked as closing the spec and tickets (a branch with no commits ahead of main can't open one earlier).
 
 6. If this changes the **frontier** of available tickets, kick off more **implementer subagents** to work on the new tickets. This allows for maximum concurrency.
 
-7. Once all tickets are complete, load the `spec-review` skill (the Skill tool, where the CLI has one) on the integration branch and run a bounded fix loop (3 rounds max). Keep a **ledger** for it: a text file outside the repo (beside step 2's notes, if that step ran), one line per ruling and per round, shown to the user with step 8's result.
+7. Once all tickets are complete, load the `matt-spec-review` skill (the Skill tool, where the CLI has one) on the integration branch and run a bounded fix loop (3 rounds max). Keep a **ledger** for it: a text file outside the repo (beside step 2's notes, if that step ran), one line per ruling and per round, shown to the user with step 8's result.
    - **Verify first.** Check each finding against the codebase and spec before dispatching a fix. Push back with technical reasoning on findings that contradict the spec, break existing behavior, or add unused scope (YAGNI), and record the ruling in the ledger.
    - **Fix.** Dispatch a fresh **implementer subagent** with the confirmed open findings (where the CLI has no subagents, fix in-session). It fixes each item, runs the covering tests, and reports the command and output. Never fix findings in this session when subagents are available.
-   - **Re-review.** Re-run `spec-review` on the integration branch (scoped to the open findings and fix diff), then record a one-line ledger entry: `Review round <R>/3: <X> fixed, <Y> open (<one-liners>)`.
+   - **Re-review.** Re-run `matt-spec-review` on the integration branch (scoped to the open findings and fix diff), then record a one-line ledger entry: `Review round <R>/3: <X> fixed, <Y> open (<one-liners>)`.
    - **Breaker (after round 3).** Stop dispatching if findings remain. Adjudicate each remaining item yourself against the spec: park contestable or non-blocking items with a ruling (`Parked: <finding>: <reason>`), or stop and ask the user if a remaining defect is load-bearing or ambiguous. Never silently discard a finding.
 
 8. If a draft PR exists, comment the code review's reports on it and mark it ready for review. Otherwise, resolve each ticket the way the issue tracker closes work, and report the integration branch.
 
 9. Clean up all **implementer subagent** worktrees.
 
-Adapted from `implement-spec` in mattpocock/skills (MIT License; see LICENSE here); bounded review fix-loop adapted from `subagent-driven-development` and `receiving-code-review` in obra/superpowers (MIT License, Copyright (c) 2025 Jesse Vincent; see `THIRD-PARTY-NOTICES.md` at the root of sieener/skill).
+Adapted from `matt-implement-spec` in mattpocock/skills (MIT License; see LICENSE here); bounded review fix-loop adapted from `subagent-driven-development` and `receiving-code-review` in obra/superpowers (MIT License, Copyright (c) 2025 Jesse Vincent; see `THIRD-PARTY-NOTICES.md` at the root of sieener/skill).

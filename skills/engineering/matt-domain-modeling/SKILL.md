@@ -1,5 +1,5 @@
 ---
-name: domain-modeling
+name: matt-domain-modeling
 description: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
 ---
 
@@ -73,4 +73,4 @@ Only offer to create an ADR when all three are true:
 
 If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](./ADR-FORMAT.md).
 
-Adapted from `domain-modeling` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `matt-domain-modeling` in mattpocock/skills (MIT License; see LICENSE here).
