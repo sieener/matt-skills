@@ -8,14 +8,14 @@ Lead with installs that update themselves. Fall back to skills.sh, labelled "man
 
 Every plugin route installs from this repo's own marketplace, `.claude-plugin/marketplace.json` and `plugin.json`; Claude Code's official marketplace, `claude-plugins-official`, lists upstream's `mattpocock-skills`, not this fork. Those routes reinstall only when the `version` in `plugin.json` changes. The Release workflow runs `npm run version`, which copies that field from `package.json`, so users get a release when the "chore: version skills" PR merges.
 
-| Agent         | Route                            | Updates itself?                                                  |
-| ------------- | -------------------------------- | ---------------------------------------------------------------- |
-| Claude Code   | `@sieener-matt-skills` marketplace     | Yes, after turning on auto-update for the marketplace in `/plugin` |
-| Codex         | `@sieener-matt-skills` marketplace     | Yes, at startup, by default                                      |
-| Copilot CLI   | `@sieener-matt-skills` marketplace     | Yes, after a one-time `autoUpdate: true`                         |
-| VS Code       | Chat: Install Plugin From Source | Yes, daily, by default                                           |
-| Gemini CLI    | `gemini skills install` (copies) | No. A Gemini extension would need a flat `skills/<name>/` layout |
-| Everyone else | skills.sh                        | No. Run `npx skills update`, and re-run `add` for new skills     |
+| Agent         | Route                              | Updates itself?                                                    |
+| ------------- | ---------------------------------- | ------------------------------------------------------------------ |
+| Claude Code   | `@sieener-matt-skills` marketplace | Yes, after turning on auto-update for the marketplace in `/plugin` |
+| Codex         | `@sieener-matt-skills` marketplace | Yes, at startup, by default                                        |
+| Copilot CLI   | `@sieener-matt-skills` marketplace | Yes, after a one-time `autoUpdate: true`                           |
+| VS Code       | Chat: Install Plugin From Source   | Yes, daily, by default                                             |
+| Gemini CLI    | `gemini skills install` (copies)   | No. A Gemini extension would need a flat `skills/<name>/` layout   |
+| Everyone else | skills.sh                          | No. Run `npx skills update`, and re-run `add` for new skills       |
 
 Sources (2026-10-08): Codex `core-plugins/src/manager.rs`; Copilot [cli-config-dir-reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference); VS Code `pluginAutoUpdate.ts`; Gemini `skillLoader.ts`.
 
