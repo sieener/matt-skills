@@ -8,14 +8,14 @@ Lead with installs that update themselves. Fall back to skills.sh, labelled "man
 
 Every plugin route installs from this repo's own marketplace, `.claude-plugin/marketplace.json` and `plugin.json`; Claude Code's official marketplace, `claude-plugins-official`, lists upstream's `mattpocock-skills`, not this fork. Those routes reinstall only when the `version` in `plugin.json` changes. The Release workflow runs `npm run version`, which copies that field from `package.json`, so users get a release when the "chore: version skills" PR merges.
 
-| Agent         | Route                            | Updates itself?                                                  |
-| ------------- | -------------------------------- | ---------------------------------------------------------------- |
-| Claude Code   | `@sieener-skill` marketplace     | Yes, after turning on auto-update for the marketplace in `/plugin` |
-| Codex         | `@sieener-skill` marketplace     | Yes, at startup, by default                                      |
-| Copilot CLI   | `@sieener-skill` marketplace     | Yes, after a one-time `autoUpdate: true`                         |
-| VS Code       | Chat: Install Plugin From Source | Yes, daily, by default                                           |
-| Gemini CLI    | `gemini skills install` (copies) | No. A Gemini extension would need a flat `skills/<name>/` layout |
-| Everyone else | skills.sh                        | No. Run `npx skills update`, and re-run `add` for new skills     |
+| Agent         | Route                              | Updates itself?                                                    |
+| ------------- | ---------------------------------- | ------------------------------------------------------------------ |
+| Claude Code   | `@sieener-matt-skills` marketplace | Yes, after turning on auto-update for the marketplace in `/plugin` |
+| Codex         | `@sieener-matt-skills` marketplace | Yes, at startup, by default                                        |
+| Copilot CLI   | `@sieener-matt-skills` marketplace | Yes, after a one-time `autoUpdate: true`                           |
+| VS Code       | Chat: Install Plugin From Source   | Yes, daily, by default                                             |
+| Gemini CLI    | `gemini skills install` (copies)   | No. A Gemini extension would need a flat `skills/<name>/` layout   |
+| Everyone else | skills.sh                          | No. Run `npx skills update`, and re-run `add` for new skills       |
 
 Sources (2026-10-08): Codex `core-plugins/src/manager.rs`; Copilot [cli-config-dir-reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference); VS Code `pluginAutoUpdate.ts`; Gemini `skillLoader.ts`.
 
@@ -32,17 +32,17 @@ This repository is a fork of [mattpocock/skills](https://github.com/mattpocock/s
 With `npx skills` (editable files, manual updates):
 
 ```bash
-npx skills@latest add sieener/skill                 # choose from the skills
-npx skills@latest add sieener/skill --list          # list them without installing
-npx skills@latest add sieener/skill --skill <name>  # one skill
-npx skills@latest add sieener/skill@vX.Y.Z          # pinned to a release tag
+npx skills@latest add sieener/matt-skills                 # choose from the skills
+npx skills@latest add sieener/matt-skills --list          # list them without installing
+npx skills@latest add sieener/matt-skills --skill <name>  # one skill
+npx skills@latest add sieener/matt-skills@vX.Y.Z          # pinned to a release tag
 ```
 
 As a Claude Code plugin, from this repo's own marketplace:
 
 ```bash
-claude plugin marketplace add sieener/skill
-claude plugin install mattpocock-skills@sieener-skill
+claude plugin marketplace add sieener/matt-skills
+claude plugin install matt-skills@sieener-matt-skills
 ```
 
 The blocks under Installation below install this fork too.
@@ -61,11 +61,11 @@ The blocks under Installation below install this fork too.
 <canonical-block name="claude-code">
 
 ```bash
-claude plugin marketplace add sieener/skill
-claude plugin install mattpocock-skills@sieener-skill
+claude plugin marketplace add sieener/matt-skills
+claude plugin install matt-skills@sieener-matt-skills
 ```
 
-Does not update itself until you turn on auto-update for the `sieener-skill` marketplace in `/plugin`.
+Does not update itself until you turn on auto-update for the `sieener-matt-skills` marketplace in `/plugin`.
 
 </canonical-block>
 
@@ -74,8 +74,8 @@ Does not update itself until you turn on auto-update for the `sieener-skill` mar
 <canonical-block name="codex">
 
 ```bash
-codex plugin marketplace add sieener/skill
-codex plugin add mattpocock-skills@sieener-skill
+codex plugin marketplace add sieener/matt-skills
+codex plugin add matt-skills@sieener-matt-skills
 ```
 
 Updates itself at startup.
@@ -84,13 +84,13 @@ Updates itself at startup.
 
 ## GitHub Copilot (CLI and VS Code)
 
-Use the marketplace, not `copilot plugin install sieener/skill`. Copilot has deprecated direct repo installs, and they can't auto-update. The `extraKnownMarketplaces` entry follows the documented schema, but nobody has run it yet.
+Use the marketplace, not `copilot plugin install sieener/matt-skills`. Copilot has deprecated direct repo installs, and they can't auto-update. The `extraKnownMarketplaces` entry follows the documented schema, but nobody has run it yet.
 
 <canonical-block name="copilot">
 
 ```bash
-copilot plugin marketplace add sieener/skill
-copilot plugin install mattpocock-skills@sieener-skill
+copilot plugin marketplace add sieener/matt-skills
+copilot plugin install matt-skills@sieener-matt-skills
 ```
 
 Then, once, add to `~/.copilot/settings.json`:
@@ -98,12 +98,12 @@ Then, once, add to `~/.copilot/settings.json`:
 ```json
 {
   "extraKnownMarketplaces": {
-    "sieener-skill": { "source": { "source": "github", "repo": "sieener/skill" }, "autoUpdate": true }
+    "sieener-matt-skills": { "source": { "source": "github", "repo": "sieener/matt-skills" }, "autoUpdate": true }
   }
 }
 ```
 
-In VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/sieener/skill`. It updates daily.
+In VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/sieener/matt-skills`. It updates daily.
 
 </canonical-block>
 
@@ -114,8 +114,8 @@ Gemini doesn't read `.claude-plugin`, and `--path` takes one bucket. One install
 <canonical-block name="gemini">
 
 ```bash
-gemini skills install https://github.com/sieener/skill.git --path skills/engineering
-gemini skills install https://github.com/sieener/skill.git --path skills/productivity
+gemini skills install https://github.com/sieener/matt-skills.git --path skills/engineering
+gemini skills install https://github.com/sieener/matt-skills.git --path skills/productivity
 ```
 
 Re-run both commands to update.
@@ -129,7 +129,7 @@ Re-run both commands to update.
 <canonical-block name="other-agents">
 
 ```bash
-npx skills@latest add sieener/skill -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose
+npx skills@latest add sieener/matt-skills -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose
 ```
 
 When the installer asks which skills to take, include `matt-setup-agent-skills`. To update, run `npx skills@latest update`, and re-run `add` to pick up new skills.
@@ -141,7 +141,7 @@ Use the single-skill form wherever one skill is named on its own. `docs/` pages 
 <canonical-block name="skills-sh-one-skill">
 
 ```bash
-npx skills@latest add sieener/skill --skill=<name>
+npx skills@latest add sieener/matt-skills --skill=<name>
 ```
 
 ```bash

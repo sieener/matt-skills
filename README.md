@@ -31,17 +31,17 @@ Pick one of the two routes.
 With `npx skills` (editable files, manual updates):
 
 ```bash
-npx skills@latest add sieener/skill                 # choose from the skills
-npx skills@latest add sieener/skill --list          # list them without installing
-npx skills@latest add sieener/skill --skill <name>  # one skill
-npx skills@latest add sieener/skill@vX.Y.Z          # pinned to a release tag
+npx skills@latest add sieener/matt-skills                 # choose from the skills
+npx skills@latest add sieener/matt-skills --list          # list them without installing
+npx skills@latest add sieener/matt-skills --skill <name>  # one skill
+npx skills@latest add sieener/matt-skills@vX.Y.Z          # pinned to a release tag
 ```
 
 As a Claude Code plugin, from this repo's own marketplace:
 
 ```bash
-claude plugin marketplace add sieener/skill
-claude plugin install mattpocock-skills@sieener-skill
+claude plugin marketplace add sieener/matt-skills
+claude plugin install matt-skills@sieener-matt-skills
 ```
 
 The blocks under Installation below install this fork too.
@@ -54,7 +54,7 @@ The blocks under Installation below install this fork too.
 | In-progress skills | Hidden from a default install; name one with `--skill <name>` | No | No | No |
 | Codex invocation policy (`agents/openai.yaml`) | Yes, copied with each skill | Yes, ships in each skill folder | Not read | Not read |
 
-The plugin installs in Pi as a package (`pi install git:github.com/sieener/skill@<tag>`) and in Antigravity from `.antigravity-plugin/plugin.json` (`agy plugin install https://github.com/sieener/skill/tree/<tag>`). Claude Code and Codex list its skills as `mattpocock-skills:<skill>`; Pi and Antigravity list the bare name.
+The plugin installs in Pi as a package (`pi install git:github.com/sieener/matt-skills@<tag>`) and in Antigravity from `.antigravity-plugin/plugin.json` (`agy plugin install https://github.com/sieener/matt-skills/tree/<tag>`). Claude Code and Codex list its skills as `matt-skills:<skill>`; Pi and Antigravity list the bare name.
 
 This fork ships no hooks, commands or agents. An `npx skills` install copies skill folders only, so it would load none of them anyway.
 
@@ -68,11 +68,11 @@ A plugin updates itself once its marketplace has auto-update on. [skills.sh](htt
 <summary><strong>Claude Code</strong></summary>
 
 ```bash
-claude plugin marketplace add sieener/skill
-claude plugin install mattpocock-skills@sieener-skill
+claude plugin marketplace add sieener/matt-skills
+claude plugin install matt-skills@sieener-matt-skills
 ```
 
-Does not update itself until you turn on auto-update for the `sieener-skill` marketplace in `/plugin`.
+Does not update itself until you turn on auto-update for the `sieener-matt-skills` marketplace in `/plugin`.
 
 </details>
 
@@ -80,8 +80,8 @@ Does not update itself until you turn on auto-update for the `sieener-skill` mar
 <summary><strong>Codex</strong></summary>
 
 ```bash
-codex plugin marketplace add sieener/skill
-codex plugin add mattpocock-skills@sieener-skill
+codex plugin marketplace add sieener/matt-skills
+codex plugin add matt-skills@sieener-matt-skills
 ```
 
 Updates itself at startup.
@@ -92,8 +92,8 @@ Updates itself at startup.
 <summary><strong>GitHub Copilot</strong> (CLI and VS Code)</summary>
 
 ```bash
-copilot plugin marketplace add sieener/skill
-copilot plugin install mattpocock-skills@sieener-skill
+copilot plugin marketplace add sieener/matt-skills
+copilot plugin install matt-skills@sieener-matt-skills
 ```
 
 Then, once, add to `~/.copilot/settings.json`:
@@ -101,12 +101,12 @@ Then, once, add to `~/.copilot/settings.json`:
 ```json
 {
   "extraKnownMarketplaces": {
-    "sieener-skill": { "source": { "source": "github", "repo": "sieener/skill" }, "autoUpdate": true }
+    "sieener-matt-skills": { "source": { "source": "github", "repo": "sieener/matt-skills" }, "autoUpdate": true }
   }
 }
 ```
 
-In VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/sieener/skill`. It updates daily.
+In VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/sieener/matt-skills`. It updates daily.
 
 </details>
 
@@ -114,8 +114,8 @@ In VS Code, run **Chat: Install Plugin From Source** and enter `https://github.c
 <summary><strong>Gemini CLI</strong> (manual updates)</summary>
 
 ```bash
-gemini skills install https://github.com/sieener/skill.git --path skills/engineering
-gemini skills install https://github.com/sieener/skill.git --path skills/productivity
+gemini skills install https://github.com/sieener/matt-skills.git --path skills/engineering
+gemini skills install https://github.com/sieener/matt-skills.git --path skills/productivity
 ```
 
 Re-run both commands to update.
@@ -126,7 +126,7 @@ Re-run both commands to update.
 <summary><strong>Any other agent, or editable files</strong> (manual updates)</summary>
 
 ```bash
-npx skills@latest add sieener/skill -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose
+npx skills@latest add sieener/matt-skills -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose
 ```
 
 When the installer asks which skills to take, include `matt-setup-agent-skills`. To update, run `npx skills@latest update`, and re-run `add` to pick up new skills.

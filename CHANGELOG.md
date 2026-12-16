@@ -1,4 +1,10 @@
-# mattpocock-skills
+# matt-skills
+
+## 1.3.2-sieener.4
+
+### Patch Changes
+
+- The plugin is now `matt-skills`, author first, and its repo is `sieener/matt-skills`. No skill changed.
 
 ## 1.3.2
 
