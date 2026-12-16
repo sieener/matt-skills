@@ -8,9 +8,9 @@ Some adapted skills carry sections from [obra/superpowers](https://github.com/ob
 
 | Skill | Adapted from |
 | --- | --- |
-| `implement` | `skills/receiving-code-review` |
-| `implement-spec` | `skills/subagent-driven-development`, `skills/receiving-code-review` |
-| `writing-for-agents` | `skills/writing-skills` |
+| `matt-implement` | `skills/receiving-code-review` |
+| `matt-implement-spec` | `skills/subagent-driven-development`, `skills/receiving-code-review` |
+| `matt-writing-for-agents` | `skills/writing-skills` |
 
 MIT License
 

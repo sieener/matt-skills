@@ -22,8 +22,8 @@ When a task plainly recurs, offer the user a recurring job for it, harness-permi
 
 Some procedures you delegate live in other skills, installed beside this one. To run one, read its `SKILL.md` at the path below, relative to this skill's directory, and follow it.
 
-- **Retro** (`../retro/SKILL.md`): run a retro on about one in five of your subagents' sessions, including those an `implement-spec` run dispatches. Pick first the ones where something went wrong. In place of retro's last step, decide yourself which candidates are worth pursuing, then pursue them.
-- **Large chunks of work**: write a spec with `../to-spec/SKILL.md`, break it into tickets with `../to-tickets/SKILL.md`, publish both to the issue tracker, then implement them with `../implement-spec/SKILL.md`.
+- **Retro** (`../matt-retro/SKILL.md`): run a retro on about one in five of your subagents' sessions, including those a `matt-implement-spec` run dispatches. Pick first the ones where something went wrong. In place of retro's last step, decide yourself which candidates are worth pursuing, then pursue them.
+- **Large chunks of work**: write a spec with `../matt-to-spec/SKILL.md`, break it into tickets with `../matt-to-tickets/SKILL.md`, publish both to the issue tracker, then implement them with `../matt-implement-spec/SKILL.md`.
 
 ## Remember
 
@@ -44,7 +44,7 @@ Three operations keep it alive:
 The wiki is a historical record. It never claims to describe how things are now, because it cannot keep up with the code.
 
 - Date every claim: "On 2026-10-13, Matt decided..."
-- When a claim concerns code, cite the commit it was true at, with its repo: "As of `mattpocock/skills@abc1234`, `retro` loads `writing-for-agents` in step 1."
+- When a claim concerns code, cite the commit it was true at, with its repo: "As of `mattpocock/skills@abc1234`, `matt-retro` loads `matt-writing-for-agents` in step 1."
 - Write every claim about code with a date or commit beside it, never a bare "currently", "now" or "is".
 - When something changes, add a new dated claim and mark the old one superseded. Leave the old one as written.
 

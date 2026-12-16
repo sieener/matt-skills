@@ -1,0 +1,19 @@
+---
+name: matt-implement
+description: "Implement a piece of work based on a spec or set of tickets."
+disable-model-invocation: true
+---
+
+Implement the work described by the user in the spec or tickets.
+
+If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
+
+Where possible, load the `matt-tdd` skill (the Skill tool, where the CLI has one) at pre-agreed seams.
+
+Run typechecking regularly, single test files regularly, and the full test suite once at the end.
+
+Once done, commit your work to the current branch.
+
+Then load the `matt-spec-review` skill (the Skill tool, where the CLI has one) to review the work. Before fixing any finding, verify it against the codebase and spec: fix confirmed issues and re-run the covering tests; push back with technical reasoning (citing code, tests, or spec) on findings that are wrong, break existing behavior, or violate YAGNI, and ask the user when a finding is ambiguous or conflicts with the spec. Commit any fixes on top.
+
+Adapted from `implement` in mattpocock/skills (MIT License; see LICENSE here); review-verification guidance adapted from `receiving-code-review` in obra/superpowers (MIT License, Copyright (c) 2025 Jesse Vincent; see `THIRD-PARTY-NOTICES.md` at the root of sieener/skill).

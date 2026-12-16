@@ -2,7 +2,7 @@
 
 Skill names are not changed because a harness ships a built-in command or skill with the same name (`/prototype`, `/research`, `/code-review`, and so on). Requests to rename a skill, or add an alias, to avoid a collision are out of scope.
 
-This fork makes one exception: upstream's `code-review` is `spec-review` here, because Claude Code bundles a `/code-review`.
+This fork makes one exception: upstream's `code-review` is `matt-spec-review` here, because Claude Code bundles a `/code-review`.
 
 ## Why this is out of scope
 
@@ -14,7 +14,7 @@ The way through is namespaced invocation. The Claude Code plugin exposes every s
 
 ```
 /<plugin-name>:research
-/<plugin-name>:spec-review
+/<plugin-name>:matt-spec-review
 ```
 
 If you installed with skills.sh, the files are yours: rename the folder and the `name:` field in your copy.
