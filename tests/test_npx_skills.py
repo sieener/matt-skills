@@ -19,7 +19,7 @@ SKILLS = REPO / "skills"
 # Antigravity reads only this many bytes of a SKILL.md.
 MAX_SKILL_BYTES = 24000
 NAME = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-PLUGIN_PREFIX = re.compile(r"\b(superpowers|agent-skills|mattpocock-skills):[a-z]")
+PLUGIN_PREFIX = re.compile(r"\b(superpowers|agent-skills|matt-skills):[a-z]")
 MD_LINK = re.compile(r"\]\(([^)\s]+)\)")
 PARENT_PATH = re.compile(r"(?<![\w.])(\.\./[\w./-]*[\w-])")
 # The CLI drops these from an install; links into them are as broken as links outside.
