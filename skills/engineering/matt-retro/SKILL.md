@@ -1,5 +1,5 @@
 ---
-name: retro
+name: matt-retro
 description: "Conduct a retrospective on a coding session."
 disable-model-invocation: true
 ---
@@ -43,4 +43,4 @@ You have access to several files in the repo:
 - Docs: use docs as references files, pointed to by other files. Look for existing docs before writing new ones.
 - Skills: use skills for docs (since their description goes into the agent's context window), or for user-invoked commands. Follow the advice in the `matt-writing-for-agents` skill.
 
-Adapted from `retro` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `matt-retro` in mattpocock/skills (MIT License; see LICENSE here).
