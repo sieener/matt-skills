@@ -45,9 +45,9 @@ Every ticket carries a `wayfinder:<type>` label. Each ticket is either **[HITL](
 
 | Type | Mode | Reach for it when | Resolved by |
 | --- | --- | --- | --- |
-| `matt-grilling` | HITL | The default. The question can be settled by talking it through. | [matt-grilling](https://aihero.dev/skills-grilling) plus [matt-domain-modeling](https://aihero.dev/skills-domain-modeling), in a fresh session |
-| `matt-prototype` | HITL | "How should this look" or "how should this behave": a question talking cannot settle. | [matt-prototype](https://aihero.dev/skills-prototype), with a link from the ticket to the built artifact |
-| `matt-research` | AFK | A fact outside the working directory is blocking a decision. | A [matt-research](https://aihero.dev/skills-research) [subagent](https://www.aihero.dev/ai-coding-dictionary/subagent), started when you chart the map and run in parallel on a `research/<name>` branch |
+| `grilling` | HITL | The default. The question can be settled by talking it through. | [matt-grilling](https://aihero.dev/skills-grilling) plus [matt-domain-modeling](https://aihero.dev/skills-domain-modeling), in a fresh session |
+| `prototype` | HITL | "How should this look" or "how should this behave": a question talking cannot settle. | [matt-prototype](https://aihero.dev/skills-prototype), with a link from the ticket to the built artifact |
+| `research` | AFK | A fact outside the working directory is blocking a decision. | A [matt-research](https://aihero.dev/skills-research) [subagent](https://www.aihero.dev/ai-coding-dictionary/subagent), started when you chart the map and run in parallel on a `research/<name>` branch |
 | `task` | Either | Nothing to decide, but manual work blocks a decision, such as provisioning access, signing up for a service, or moving data so you can see its shape. | The agent alone where it can, otherwise a precise checklist for the human |
 
 `task` is the only type that *does* rather than decides. It belongs on the map only because it unblocks a decision, never because it delivers part of the destination. This type goes wrong most often in practice. Agents read it as an implementation step and start to write product code inside the map.
