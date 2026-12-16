@@ -111,4 +111,4 @@ Capture everything resolved during grilling under "established so far" so the wo
 
 If prior triage notes exist on the issue or PR, read them, check whether the reporter has answered any outstanding questions, and present an updated picture before continuing. Don't re-ask resolved questions.
 
-Adapted from `matt-triage` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `triage` in mattpocock/skills (MIT License; see LICENSE here).

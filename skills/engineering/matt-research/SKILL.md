@@ -11,4 +11,4 @@ Its job:
 2. Write the findings to a single Markdown file, citing each claim's source.
 3. Save it where the repo already keeps such notes; match the existing convention, and if there is none, put it somewhere sensible and say where.
 
-Adapted from `matt-research` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `research` in mattpocock/skills (MIT License; see LICENSE here).

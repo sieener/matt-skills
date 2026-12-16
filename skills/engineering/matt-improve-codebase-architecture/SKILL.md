@@ -63,4 +63,4 @@ Side effects happen inline as decisions crystallize; load the `matt-domain-model
 - **User rejects the candidate with a load-bearing reason?** Offer an ADR, framed as: _"Want me to record this as an ADR so future architecture reviews don't re-suggest it?"_ Only offer when the reason would actually be needed by a future explorer to avoid re-suggesting the same thing; skip ephemeral reasons ("not worth it right now") and self-evident ones.
 - **Want to explore alternative interfaces for the deepened module?** Load the `matt-codebase-design` skill (the Skill tool, where the CLI has one) and use its design-it-twice parallel sub-agent pattern.
 
-Adapted from `matt-improve-codebase-architecture` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `improve-codebase-architecture` in mattpocock/skills (MIT License; see LICENSE here).

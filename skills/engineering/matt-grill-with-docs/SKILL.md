@@ -6,4 +6,4 @@ disable-model-invocation: true
 
 Load the `matt-grilling` and `matt-domain-modeling` skills (the Skill tool, where the CLI has one).
 
-Adapted from `matt-grill-with-docs` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `grill-with-docs` in mattpocock/skills (MIT License; see LICENSE here).

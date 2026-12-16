@@ -40,4 +40,4 @@ The interview ends when every branch is settled and nothing is silently
 assumed. Summarize the decisions and wait for the user to confirm before acting
 on them.
 
-Adapted from `matt-grilling` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `grilling` in mattpocock/skills (MIT License; see LICENSE here).

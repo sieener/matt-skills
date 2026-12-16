@@ -169,4 +169,4 @@ Describe whether it's a one-way or two-way door. You can walk back through two-w
 
 The blast radius is the potential impact or scope of the changes introduced by this PR. Consider all possibilities. Examples are layout shift, breakages for consumers, mobile responsiveness, etc.
 
-Adapted from `matt-pr` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `pr` in mattpocock/skills (MIT License; see LICENSE here).

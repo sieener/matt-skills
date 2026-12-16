@@ -115,4 +115,4 @@ getUser(fromAny({ body: { id: 123 } }));
    - [ ] Add imports from `@total-typescript/shoehorn`
    - [ ] Run the repo's type check and the migrated tests; fix and rerun until both pass
 
-Adapted from `matt-migrate-to-shoehorn` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `migrate-to-shoehorn` in mattpocock/skills (MIT License; see LICENSE here).

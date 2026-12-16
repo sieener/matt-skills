@@ -148,4 +148,4 @@ The glossary is the one reference kept outside `./reference/`: it is `GLOSSARY.m
 
 The user will sometimes express preferences of how they want to be taught, or things you should keep in mind. This is the place to record those preferences, so you can refer back to them when designing lessons or working with the user.
 
-Adapted from `matt-teach` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `teach` in mattpocock/skills (MIT License; see LICENSE here).

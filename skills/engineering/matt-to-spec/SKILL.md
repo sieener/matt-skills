@@ -74,4 +74,4 @@ Any further notes about the feature.
 
 </spec-template>
 
-Adapted from `matt-to-spec` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `to-spec` in mattpocock/skills (MIT License; see LICENSE here).

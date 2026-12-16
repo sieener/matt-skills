@@ -73,4 +73,4 @@ Only offer to create an ADR when all three are true:
 
 If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](./ADR-FORMAT.md).
 
-Adapted from `matt-domain-modeling` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `domain-modeling` in mattpocock/skills (MIT License; see LICENSE here).

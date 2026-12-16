@@ -137,4 +137,4 @@ Required before declaring done:
 - [ ] Throwaway prototypes deleted (or moved to a clearly-marked debug location)
 - [ ] The hypothesis that turned out correct is stated in the commit / PR message, so the next debugger learns
 
-Adapted from `matt-diagnosing-bugs` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `diagnosing-bugs` in mattpocock/skills (MIT License; see LICENSE here).

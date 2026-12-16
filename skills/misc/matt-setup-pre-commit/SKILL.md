@@ -89,4 +89,4 @@ The commit runs the new hook. If the hook fails, fix what it reports and commit 
 
 - `prettier --ignore-unknown` skips files Prettier can't parse (images, etc.)
 
-Adapted from `matt-setup-pre-commit` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `setup-pre-commit` in mattpocock/skills (MIT License; see LICENSE here).

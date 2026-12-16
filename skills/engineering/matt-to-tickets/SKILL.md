@@ -104,4 +104,4 @@ The end-to-end behaviour this ticket makes work, from the user's perspective, no
 
 In either form, avoid specific file paths or code snippets: they go stale fast. Exception: if a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it and note briefly that it came from a prototype. Trim to the decision-rich parts, not a working demo, just the important bits.
 
-Adapted from `matt-to-tickets` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `to-tickets` in mattpocock/skills (MIT License; see LICENSE here).

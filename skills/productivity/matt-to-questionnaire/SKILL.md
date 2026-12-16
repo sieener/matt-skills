@@ -53,4 +53,4 @@ A closing catch-all: anything we didn't ask that we should know?
 
 </questionnaire-template>
 
-Adapted from `matt-to-questionnaire` in mattpocock/skills (MIT License; see LICENSE here).
+Adapted from `to-questionnaire` in mattpocock/skills (MIT License; see LICENSE here).
